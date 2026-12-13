@@ -1,4 +1,4 @@
-Dockerfile
+
 # Stage 1: Build the Application
 # We use node:20 as the base for building and installing dependencies.
 FROM node:20 AS build
